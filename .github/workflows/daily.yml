@@ -1,0 +1,49 @@
+name: Daily EIS update
+
+on:
+  schedule:
+    - cron: "0 12 * * *"      # 12:00 UTC = 7:00 US Eastern (8:00 in summer)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths: [data/scans.json]  # close issues as soon as scan results are pushed
+
+permissions:
+  contents: write   # commit the refreshed data
+  issues: write     # open/close the to-do issues
+
+concurrency:
+  group: daily-eis
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch EISs open for comment
+        run: python scripts/fetch.py
+
+      - name: Commit data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/open.json data/seen.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "Update open EISs $(date -u +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Open and close to-do issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/sync_issues.py

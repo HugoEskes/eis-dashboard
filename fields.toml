@@ -1,0 +1,88 @@
+# Scientific fields and the terms that signal them in an EIS.
+#
+# scripts/scan.py counts these terms page by page. Matching is case-insensitive
+# and on whole words; "habitat" also matches "habitats", but not "inhabitant".
+# Edit freely, then re-run `uv run scripts/scan.py --all` to rescore every EIS.
+#
+# min_hits: below this many matches in an EIS, the field is not tagged at all,
+# so a passing mention in a boilerplate chapter does not count as relevance.
+
+[fields.hydrology]
+label = "Hydrology & water"
+min_hits = 15
+terms = ["groundwater", "aquifer", "streamflow", "surface water", "watershed",
+         "floodplain", "flood", "runoff", "water quality", "sediment", "erosion",
+         "hydrologic", "hydraulic", "recharge", "stormwater", "turbidity",
+         "water rights", "riparian", "drainage", "discharge"]
+
+[fields.ecology]
+label = "Ecology & wildlife"
+min_hits = 15
+terms = ["endangered species", "threatened species", "critical habitat", "habitat",
+         "wildlife", "migratory bird", "Endangered Species Act", "biological opinion",
+         "biological assessment", "invasive species", "vegetation", "fisheries",
+         "fish passage", "salmon", "bat", "raptor", "pollinator", "biodiversity"]
+
+[fields.wetlands]
+label = "Wetlands & aquatic"
+min_hits = 10
+terms = ["wetland", "Section 404", "waters of the United States", "WOTUS",
+         "estuary", "estuarine", "aquatic resources", "mitigation bank",
+         "compensatory mitigation", "submerged aquatic vegetation", "tidal"]
+
+[fields.coastal]
+label = "Coastal & marine"
+min_hits = 10
+terms = ["coastal", "marine", "shoreline", "sea level rise", "essential fish habitat",
+         "marine mammal", "Coastal Zone Management", "dredging", "offshore",
+         "benthic", "seagrass", "coral"]
+
+[fields.air_climate]
+label = "Air quality & climate"
+min_hits = 15
+terms = ["air quality", "greenhouse gas", "GHG", "emissions", "carbon dioxide",
+         "CO2", "methane", "particulate matter", "PM2.5", "PM10", "ozone",
+         "nonattainment", "NAAQS", "climate change", "social cost of carbon"]
+
+[fields.geology]
+label = "Geology, soils & hazards"
+min_hits = 10
+terms = ["geology", "geologic", "soils", "seismic", "fault", "earthquake",
+         "liquefaction", "landslide", "subsidence", "karst", "mineral resources",
+         "paleontological", "farmland", "prime farmland"]
+
+[fields.fire_forest]
+label = "Forestry & fire"
+min_hits = 10
+terms = ["wildfire", "fire regime", "fuel load", "prescribed fire", "prescribed burn",
+         "timber", "forest health", "silviculture", "old growth", "grazing",
+         "rangeland", "allotment"]
+
+[fields.cultural]
+label = "Cultural & archaeological"
+min_hits = 10
+terms = ["archaeological", "cultural resources", "Section 106", "historic property",
+         "historic properties", "National Register", "traditional cultural property",
+         "tribal consultation", "sacred site", "State Historic Preservation Officer",
+         "SHPO"]
+
+[fields.social]
+label = "Socioeconomics & communities"
+min_hits = 15
+terms = ["environmental justice", "socioeconomic", "low-income", "minority population",
+         "displacement", "relocation", "noise", "public health", "community cohesion",
+         "Title VI", "disadvantaged communities", "property values", "employment"]
+
+[fields.geospatial]
+label = "Geospatial & remote sensing"
+min_hits = 5
+terms = ["GIS", "remote sensing", "LiDAR", "satellite imagery", "aerial imagery",
+         "orthophoto", "digital elevation model", "DEM", "land cover", "NLCD",
+         "spatial analysis", "viewshed"]
+
+[fields.energy]
+label = "Energy & infrastructure"
+min_hits = 15
+terms = ["transmission line", "solar", "wind turbine", "pipeline", "liquefied natural gas",
+         "LNG", "nuclear", "battery storage", "substation", "generation capacity",
+         "megawatt", "MW"]

@@ -1,0 +1,4 @@
+# Downloaded EIS PDFs stay local; only scan results are published.
+inbox/
+__pycache__/
+.venv/

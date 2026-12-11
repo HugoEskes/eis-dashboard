@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EISs open for public comment</title>
+<meta name="description" content="Federal Environmental Impact Statements currently open for public comment, by state and scientific field. Updated daily from EPA's e-NEPA database.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>EISs open for public comment</h1>
+    <p class="lede">Federal Environmental Impact Statements you can comment on right now, by state and scientific field.
+      Updated daily from <a href="https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search" rel="noopener">EPA's EIS database</a>.</p>
+    <dl class="stats" id="stats" aria-live="polite"></dl>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <section class="map-panel" aria-label="Map of open EISs by state">
+    <div class="map-box">
+      <svg id="map" role="img" aria-label="Map of US states shaded by the number of EISs open for comment"></svg>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="scope" id="scope"></div>
+    <p class="hint">Click a state to list its EISs. A project in several states counts in each.</p>
+  </section>
+
+  <section class="list-panel" aria-label="EISs open for comment">
+    <form class="filters" id="filters" onsubmit="return false">
+      <input type="search" id="q" placeholder="Search title, agency, contact…" aria-label="Search">
+      <select id="stage" aria-label="Stage">
+        <option value="">All stages</option>
+        <option value="Draft">Draft</option>
+        <option value="Final">Final</option>
+        <option value="Supplement">Supplements &amp; revised</option>
+      </select>
+      <select id="field" aria-label="Scientific field"><option value="">All fields</option></select>
+      <select id="sort" aria-label="Sort">
+        <option value="due">Closing soonest</option>
+        <option value="new">Newest first</option>
+        <option value="pages">Most pages</option>
+      </select>
+    </form>
+    <div class="active" id="active"></div>
+    <ol class="cards" id="cards"></ol>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p><strong>About the data.</strong> Listing, deadlines and document lists come from EPA's
+    <a href="https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&amp;commonSearch=openComment" rel="noopener">e-NEPA database</a>,
+    checked once a day. Field tags come from a keyword scan of the EIS PDFs and show where a topic is discussed, not how important it is.
+    Always confirm the deadline and how to submit comments in the Federal Register notice or on the lead agency's project page.
+    This database records EIS publication, not project approval: an agency's decision is issued separately in a Record of Decision.</p>
+  <p id="updated"></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

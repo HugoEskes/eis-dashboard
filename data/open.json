@@ -1,0 +1,1057 @@
+{
+ "updated": "2026-12-11T23:16+00:00",
+ "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
+ "eis": [
+  {
+   "eis_id": "577344",
+   "title": "Lower Missouri River Basin Flood Risk and Resiliency Comprehensive Study (System Plan) & Integrated Programmatic Environmental Impact Statement",
+   "ceq": "20260141",
+   "type": "Final",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-13",
+   "uid": "PEIS-202-00-G5P-1728988668",
+   "lead_agency": "U.S. Army Corps of Engineers",
+   "cooperating_agencies": "EPA, FEMA, USFWS, NRCS",
+   "state_raw": "Multi",
+   "comment_due": "2026-12-14",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2025-04-28",
+   "contact_name": "Dave Crane",
+   "contact_phone": "402-995-2676",
+   "states": [
+    "MO",
+    "IA",
+    "KS",
+    "NE"
+   ],
+   "documents": [
+    {
+     "name": "508_0. LoMo FRR Comprehensive Study Final Report_20261029.pdf",
+     "pages": 398,
+     "mb": 18.6
+    },
+    {
+     "name": "508_APPENDIX A.1_Past Performance Assessment_Final_20261016.pdf",
+     "pages": 93,
+     "mb": 4.5
+    },
+    {
+     "name": "508_APPENDIX A.2.1_RAS_Calibration_Final_20251107.pdf",
+     "pages": 128,
+     "mb": 13.5
+    },
+    {
+     "name": "508_APPENDIX A.2.2_RAS_Calibration_Final_20251107.pdf",
+     "pages": 52,
+     "mb": 4.7
+    },
+    {
+     "name": "508_APPENDIX A.3_Modeling Alternatives and Results_Final_20261016.pdf",
+     "pages": 161,
+     "mb": 14.4
+    },
+    {
+     "name": "508_Appendix A.3_X Modeling Alternative and Results Attachment_Final_20261016.pdf",
+     "pages": 277,
+     "mb": 37.3
+    },
+    {
+     "name": "508_APPENDIX A.4_Resiliency_Final_20261016.pdf",
+     "pages": 32,
+     "mb": 2.5
+    },
+    {
+     "name": "508_APPENDIX A.5_Stage Frequency_Final_508_POSTED_20260921.pdf",
+     "pages": 85,
+     "mb": 6.9
+    },
+    {
+     "name": "508_APPENDIX B Cost Appendix_Final_20261016.pdf",
+     "pages": 63,
+     "mb": 12.9
+    },
+    {
+     "name": "508_APPENDIX C_Environmental Appendix_Final_20261016.pdf",
+     "pages": 159,
+     "mb": 20.5
+    },
+    {
+     "name": "508_APPENDIX D_Real Estate Appendix_Final_20261027.pdf",
+     "pages": 26,
+     "mb": 0.9
+    },
+    {
+     "name": "508_APPENDIX E_Economic and Social Considerations_Final_20261016.pdf",
+     "pages": 164,
+     "mb": 11.3
+    },
+    {
+     "name": "508_APPENDIX F_Public Involvement Appendix_FInal_20261016.pdf",
+     "pages": 290,
+     "mb": 82.3
+    },
+    {
+     "name": "508_APPENDIX G_Maps_Final_20261016.pdf",
+     "pages": 43,
+     "mb": 35.4
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577344",
+   "map_states": [
+    "MO",
+    "IA",
+    "KS",
+    "NE"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "577856",
+   "title": "Yahthumb Solar Project",
+   "ceq": "20260142",
+   "type": "Final",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-13",
+   "uid": "",
+   "lead_agency": "Bureau of Indian Affairs",
+   "cooperating_agencies": "BLM, EPA, USFWS",
+   "state_raw": "NV",
+   "comment_due": "2026-12-14",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2021-06-25",
+   "contact_name": "John F. Krause",
+   "contact_phone": "480-993-6497",
+   "states": [
+    "NV"
+   ],
+   "documents": [
+    {
+     "name": "Yahthumb Project Final EIS - Volume 1 (11-2-26)_508.pdf",
+     "pages": 146,
+     "mb": 10.6
+    },
+    {
+     "name": "Yahthumb Project Final EIS - Volume 2 (11-2-26)_508.pdf",
+     "pages": 377,
+     "mb": 24.9
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577856",
+   "map_states": [
+    "NV"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "577589",
+   "title": "Proposed Green Bay National Estuarine Research Reserve",
+   "ceq": "20260140",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-06",
+   "uid": "",
+   "lead_agency": "National Oceanic and Atmospheric Administration",
+   "cooperating_agencies": "",
+   "state_raw": "WI",
+   "comment_due": "2026-12-21",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-01-25",
+   "contact_name": "Erica Seiden",
+   "contact_phone": "240-429-5166",
+   "states": [
+    "WI"
+   ],
+   "documents": [
+    {
+     "name": "Proposed Green Bay National Estuarine Research Reserve Draft Environmental Impact Statement.pdf",
+     "pages": 260,
+     "mb": 9.3
+    },
+    {
+     "name": "Bay of Green Bay National Estuarine Research Reserve Draft Management Plan.pdf",
+     "pages": 155,
+     "mb": 5.6
+    },
+    {
+     "name": "Proposed Green Bay National Estuarine Research Reserve Designation DEIS and DMP Transmittal Memo.pdf",
+     "pages": 2,
+     "mb": 0.2
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577589",
+   "map_states": [
+    "WI"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "570327",
+   "title": "Highway 252/I-94",
+   "ceq": "20260133",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-10-23",
+   "uid": "",
+   "lead_agency": "Federal Highway Administration",
+   "cooperating_agencies": "EPA, FTA, USACE",
+   "state_raw": "MN",
+   "comment_due": "2026-12-22",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-04-15",
+   "contact_name": "Anna Varney",
+   "contact_phone": "651-291-6100",
+   "states": [
+    "MN"
+   ],
+   "documents": [
+    {
+     "name": "Hwy252&I-94DEIS_A_SignaturePage, Table of Contents, Abbreviations.pdf",
+     "pages": 9,
+     "mb": 0.8
+    },
+    {
+     "name": "Hwy252&I-94DEIS_B_Executive Summary.pdf",
+     "pages": 5,
+     "mb": 2.2
+    },
+    {
+     "name": "Hwy252&I-94DEIS_C_Chapter1_Purpose and Need.pdf",
+     "pages": 7,
+     "mb": 5.0
+    },
+    {
+     "name": "Hwy252&I-94DEIS_D_Chapter2_Alternatives.pdf",
+     "pages": 23,
+     "mb": 11.2
+    },
+    {
+     "name": "Hwy252&I-94DEIS_E_Chapter3_AffectedEnv&Consequences.pdf",
+     "pages": 72,
+     "mb": 10.4
+    },
+    {
+     "name": "Hwy252&I-94DEIS_F_Chapter4_PublicandAgencyCoordination.pdf",
+     "pages": 5,
+     "mb": 1.5
+    },
+    {
+     "name": "Hwy252&I-94DEIS_G_Chapter5_Section4(f).pdf",
+     "pages": 7,
+     "mb": 2.7
+    },
+    {
+     "name": "Hwy252&I-94DEIS_H_List of Preparer.pdf",
+     "pages": 5,
+     "mb": 0.4
+    },
+    {
+     "name": "Hwy252&I-94DEIS_I_Index.pdf",
+     "pages": 4,
+     "mb": 0.7
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_A_Phase1AlternativesEvaluation.pdf",
+     "pages": 463,
+     "mb": 50.1
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_B_TransportationTechRpt.pdf",
+     "pages": 391,
+     "mb": 39.1
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_C_DesignLayouts.pdf",
+     "pages": 110,
+     "mb": 73.8
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_D_Phase2AlternativesEvaluation.pdf",
+     "pages": 92,
+     "mb": 3.3
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_E_WaterResourcesTechRpt.pdf",
+     "pages": 258,
+     "mb": 100.8
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_F_BiologicalResourcesTechRpt.pdf",
+     "pages": 64,
+     "mb": 3.4
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_G_CulturalResourcesTechRpt.pdf",
+     "pages": 54,
+     "mb": 7.6
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_H_EconomicsRpt.pdf",
+     "pages": 34,
+     "mb": 1.5
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_I_VisualImpactAssessment_Update.pdf",
+     "pages": 192,
+     "mb": 11.4
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_J_AirQualityAnalysis.pdf",
+     "pages": 42,
+     "mb": 5.6
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_K_NoiseTechRpt.pdf",
+     "pages": 319,
+     "mb": 54.4
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_L_HazardousMaterial&ContaminatedPropertiesTechRpt.pdf",
+     "pages": 118,
+     "mb": 88.2
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_M_Section4fTechRpt.pdf",
+     "pages": 156,
+     "mb": 12.5
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_N_EngagementRpt.pdf",
+     "pages": 38,
+     "mb": 1.6
+    },
+    {
+     "name": "Hwy252&I-94DEIS_App_O_EnvironmentalManagementPlan.pdf",
+     "pages": 10,
+     "mb": 0.2
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=570327",
+   "map_states": [
+    "MN"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "564641",
+   "title": "I-49 Lafayette Connector",
+   "ceq": "20260084",
+   "type": "Draft Supplement",
+   "epa_comment_letter_date": "2026-09-10",
+   "federal_register_date": "2026-07-24",
+   "uid": "",
+   "lead_agency": "Federal Highway Administration",
+   "cooperating_agencies": "USACE",
+   "state_raw": "LA",
+   "comment_due": "2026-12-22",
+   "amended_notice_date": "2026-10-23",
+   "amended_notice": "Revision to FR Notice Published 07/24/2026; Reopening the Comment Period to 12/22/2026.",
+   "supplemental_info": null,
+   "noi_date": "2016-06-21",
+   "contact_name": "Melinda Roberson",
+   "contact_phone": "225-757-7615",
+   "states": [
+    "LA"
+   ],
+   "documents": [
+    {
+     "name": "Appendix Front Matter \u2013 Table of Contents.pdf",
+     "pages": 2,
+     "mb": 0.5
+    },
+    {
+     "name": "Appendix A - 2003 ROD C5 and C6.pdf",
+     "pages": 39,
+     "mb": 93.4
+    },
+    {
+     "name": "Appendix B - Traffic report.pdf",
+     "pages": 45,
+     "mb": 5.0
+    },
+    {
+     "name": "Appendix C - ROD Commitments.pdf",
+     "pages": 16,
+     "mb": 4.1
+    },
+    {
+     "name": "Appendix D - Tricolored Bat Survey Report.pdf",
+     "pages": 58,
+     "mb": 96.4
+    },
+    {
+     "name": "Appendix E - Full and Partial Acquisition and Displacement Tables.pdf",
+     "pages": 9,
+     "mb": 0.8
+    },
+    {
+     "name": "Appendix F - Section 106 Programmatic Agreement.pdf",
+     "pages": 23,
+     "mb": 0.9
+    },
+    {
+     "name": "Appendix G - Section 4f Impacts on Beaver Park and Mitigation.pdf",
+     "pages": 25,
+     "mb": 7.5
+    },
+    {
+     "name": "Appendix H - Noise Report.pdf",
+     "pages": 111,
+     "mb": 11.8
+    },
+    {
+     "name": "Appendix I - Floodplain Documentation.pdf",
+     "pages": 3,
+     "mb": 1.1
+    },
+    {
+     "name": "Appendix J - Wetlands Report.pdf",
+     "pages": 41,
+     "mb": 22.9
+    },
+    {
+     "name": "Appendix K - Natural Resource Conservation Service Determination.pdf",
+     "pages": 4,
+     "mb": 1.3
+    },
+    {
+     "name": "Appendix L - Louisiana Department of Wildlife and Fisheries Determination.pdf",
+     "pages": 2,
+     "mb": 1.0
+    },
+    {
+     "name": "Appendix M - CSS Design Manual.pdf",
+     "pages": 102,
+     "mb": 18.9
+    },
+    {
+     "name": "Appendix N - Drainage Report.pdf",
+     "pages": 20,
+     "mb": 5.6
+    },
+    {
+     "name": "Appendix O - Preferred Alternative.pdf",
+     "pages": 3,
+     "mb": 1.7
+    },
+    {
+     "name": "Appendix P - NOI SOV letter recipients and responses.pdf",
+     "pages": 37,
+     "mb": 12.3
+    },
+    {
+     "name": "Appendix Q - Enviromental Checklist.pdf",
+     "pages": 6,
+     "mb": 1.8
+    },
+    {
+     "name": "Draft SEIS \u2013 I-49 Lafayette Connector 7-2026.pdf",
+     "pages": 270,
+     "mb": 58.5
+    },
+    {
+     "name": "Appendix R - Meetings and Outreach.pdf",
+     "pages": 124,
+     "mb": 24.6
+    },
+    {
+     "name": "I-49 Lafayette Connector Project Louisiana Supplemental Draft EIS 090426.pdf",
+     "pages": 1,
+     "mb": 0.2
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=564641",
+   "map_states": [
+    "LA"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "575932",
+   "title": "Planning and Management of Domestic Sheep and Goat Grazing within the Range of Bighorn Sheep",
+   "ceq": "20260134",
+   "type": "Final",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-10-23",
+   "uid": "",
+   "lead_agency": "Forest Service",
+   "cooperating_agencies": "ARS",
+   "state_raw": "WA",
+   "comment_due": "2026-12-23",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2023-02-17",
+   "contact_name": "Andrew Hart",
+   "contact_phone": "509-664-9200",
+   "states": [
+    "WA"
+   ],
+   "documents": [
+    {
+     "name": "Planning and Management of Domestic Sheep and Goat Grazing within the Range of Bighorn Sheep Environmental Impact Statement.pdf",
+     "pages": 142,
+     "mb": 1.6
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=575932",
+   "map_states": [
+    "WA"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "578306",
+   "title": "Lower Bear River Final Watershed Plan and Environmental Impact Statement",
+   "ceq": "20260145",
+   "type": "Final",
+   "epa_comment_letter_date": "2026-11-23",
+   "federal_register_date": "2026-11-20",
+   "uid": "EISX-005-53-049-1050025919",
+   "lead_agency": "Natural Resource Conservation Service",
+   "cooperating_agencies": "BR, EPA, USACE",
+   "state_raw": "UT",
+   "comment_due": "2027-01-04",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-06-14",
+   "contact_name": "Ammon Boswell",
+   "contact_phone": "435-459-1621",
+   "states": [
+    "UT"
+   ],
+   "documents": [
+    {
+     "name": "UT-Lower Bear River Plan-EIS.pdf",
+     "pages": 290,
+     "mb": 10.4
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix A.pdf",
+     "pages": 457,
+     "mb": 27.1
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix B.pdf",
+     "pages": 29,
+     "mb": 14.5
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix C.pdf",
+     "pages": 28,
+     "mb": 24.6
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix D.pdf",
+     "pages": 35,
+     "mb": 0.9
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix E1.pdf",
+     "pages": 592,
+     "mb": 42.9
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix E2.pdf",
+     "pages": 85,
+     "mb": 38.9
+    },
+    {
+     "name": "UT-Lower Bear River Plan-EIS Appendix E3.pdf",
+     "pages": 66,
+     "mb": 27.3
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=578306",
+   "map_states": [
+    "UT"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "577834",
+   "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
+   "ceq": "20260143",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-13",
+   "uid": "2137-AF45",
+   "lead_agency": "Department of Transportation",
+   "cooperating_agencies": "EPA, FERC",
+   "state_raw": "NAT",
+   "comment_due": "2027-01-04",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2025-06-06",
+   "contact_name": "Carolyn Nelson",
+   "contact_phone": "202-366-4433",
+   "states": [
+    "NAT"
+   ],
+   "documents": [
+    {
+     "name": "LNG DEIS RIN 2137-AF45 10.27.26 final.pdf",
+     "pages": 108,
+     "mb": 1.2
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577834",
+   "map_states": [],
+   "scope": [
+    "National"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "579866",
+   "title": "Rat Eradication from Four Uninhabited Aleutian Islands",
+   "ceq": "20260152",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-12-11",
+   "uid": "2025-0026317-NEPA-001",
+   "lead_agency": "Fish and Wildlife Service",
+   "cooperating_agencies": "APHIS",
+   "state_raw": "AK",
+   "comment_due": "2027-01-04",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-09-23",
+   "contact_name": "Heather Renner",
+   "contact_phone": "907-290-8918",
+   "states": [
+    "AK"
+   ],
+   "documents": [
+    {
+     "name": "Rat Eradication from Four Uninhabited Aleutian Islands Draft EIS_Vol 1_Dec 2026.pdf",
+     "pages": 150,
+     "mb": 6.5
+    },
+    {
+     "name": "Rat Eradication from Four Uninhabited Aleutian Islands Draft EIS_Vol 2_Appendices_Dec 2026.pdf",
+     "pages": 380,
+     "mb": 34.9
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579866",
+   "map_states": [
+    "AK"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "579465",
+   "title": "Verde Reservoirs Sediment Mitigation Project",
+   "ceq": "20260151",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-12-04",
+   "uid": "EISX-010-10-000-1795424063",
+   "lead_agency": "Bureau of Reclamation",
+   "cooperating_agencies": "EPA, USFWS, USFS, USACE",
+   "state_raw": "AZ",
+   "comment_due": "2027-01-04",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2025-07-11",
+   "contact_name": "Nichole Olsker",
+   "contact_phone": "623-773-6258",
+   "states": [
+    "AZ"
+   ],
+   "documents": [
+    {
+     "name": "Verde Reservoirs Sediment Mitigation Project Draft Environmental Impact Statement_Volume-1_Chapters1-4_References.pdf",
+     "pages": 282,
+     "mb": 2.5
+    },
+    {
+     "name": "Verde Reservoirs Sediment Mitigation Project Draft Environmental Impact Statement_Volume-2_Appendix A.pdf",
+     "pages": 106,
+     "mb": 36.5
+    },
+    {
+     "name": "Verde Reservoirs Sediment Mitigation Project Draft Environmental Impact Statement_Volume-3_Appendix B-Appendix O.pdf",
+     "pages": 424,
+     "mb": 26.0
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579465",
+   "map_states": [
+    "AZ"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "578461",
+   "title": "Wellsville Canyon Final Watershed Plan and Environmental Impact Statement",
+   "ceq": "20260146",
+   "type": "Final",
+   "epa_comment_letter_date": "2026-11-23",
+   "federal_register_date": "2026-11-20",
+   "uid": "EISX-005-53-049-1303575542",
+   "lead_agency": "Natural Resource Conservation Service",
+   "cooperating_agencies": "BR, EPA",
+   "state_raw": "UT",
+   "comment_due": "2027-01-04",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-05-08",
+   "contact_name": "Ammon Boswell",
+   "contact_phone": "435-459-1621",
+   "states": [
+    "UT"
+   ],
+   "documents": [
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS.pdf",
+     "pages": 243,
+     "mb": 14.2
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix A.pdf",
+     "pages": 245,
+     "mb": 14.8
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix B.pdf",
+     "pages": 23,
+     "mb": 19.6
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix C.pdf",
+     "pages": 24,
+     "mb": 27.6
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix D.pdf",
+     "pages": 23,
+     "mb": 0.5
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix E1.pdf",
+     "pages": 447,
+     "mb": 48.9
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix E2.pdf",
+     "pages": 249,
+     "mb": 49.0
+    },
+    {
+     "name": "UT_Wellsville Canyon Final Plan-EIS_Appendix E3.pdf",
+     "pages": 435,
+     "mb": 24.9
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=578461",
+   "map_states": [
+    "UT"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "579208",
+   "title": "Logan River Final Watershed Plan and Environmental Impact Statement",
+   "ceq": "20260150",
+   "type": "Final",
+   "epa_comment_letter_date": "2026-12-09",
+   "federal_register_date": "2026-11-27",
+   "uid": "EISX-005-53-049-1248426274",
+   "lead_agency": "Natural Resource Conservation Service",
+   "cooperating_agencies": "EPA, USACE",
+   "state_raw": "UT",
+   "comment_due": "2027-01-11",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-03-11",
+   "contact_name": "Ammon Boswell",
+   "contact_phone": "435-459-1621",
+   "states": [
+    "UT"
+   ],
+   "documents": [
+    {
+     "name": "Logan River Final Plan-EIS.pdf",
+     "pages": 376,
+     "mb": 6.2
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix A.pdf",
+     "pages": 1063,
+     "mb": 32.0
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix B.pdf",
+     "pages": 8,
+     "mb": 3.6
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix C.pdf",
+     "pages": 16,
+     "mb": 2.9
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix D.pdf",
+     "pages": 27,
+     "mb": 0.5
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-1.pdf",
+     "pages": 400,
+     "mb": 49.6
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-2.pdf",
+     "pages": 281,
+     "mb": 34.8
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-3.pdf",
+     "pages": 571,
+     "mb": 65.1
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-4.pdf",
+     "pages": 473,
+     "mb": 41.3
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-5.pdf",
+     "pages": 192,
+     "mb": 43.7
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579208",
+   "map_states": [
+    "UT"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "578788",
+   "title": "Project IKE Enrichment Facility in Roane County, Tennessee",
+   "ceq": "20260149",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-27",
+   "uid": "EISX-429-00-000-1770360643",
+   "lead_agency": "Nuclear Regulatory Commission",
+   "cooperating_agencies": "",
+   "state_raw": "TN",
+   "comment_due": "2027-01-11",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2026-06-11",
+   "contact_name": "Ashley Waldron",
+   "contact_phone": "301-415-7317",
+   "states": [
+    "TN"
+   ],
+   "documents": [
+    {
+     "name": "Draft Environmental Impact Statement for Project IKE Enrichment Facility.pdf",
+     "pages": 192,
+     "mb": 4.7
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=578788",
+   "map_states": [
+    "TN"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "578081",
+   "title": "Interstate 405 (I-405) Sepulveda Pass ExpressLanes Project",
+   "ceq": "20260144",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-11-20",
+   "uid": "07-35433",
+   "lead_agency": "California Department of Transportation",
+   "cooperating_agencies": "EPA, USACE",
+   "state_raw": "CA",
+   "comment_due": "2027-02-02",
+   "amended_notice_date": "2026-12-11",
+   "amended_notice": "Revision to FR Notice Published 11/20/2026; Extending the Comment Period from 01/19/2027 to 02/02/2027.",
+   "supplemental_info": null,
+   "noi_date": "2021-08-11",
+   "contact_name": "Dawm Kukla",
+   "contact_phone": "213-897-3643",
+   "states": [
+    "CA"
+   ],
+   "documents": [
+    {
+     "name": "I-405-SepulvedaPassExpressLanes-DEIR-DEIS_Chapters1to3.8.pdf",
+     "pages": 320,
+     "mb": 53.3
+    },
+    {
+     "name": "I-405-SepulvedaPassExpressLanes-DEIR-DEIS_Chapters3.9to3.17.pdf",
+     "pages": 460,
+     "mb": 106.4
+    },
+    {
+     "name": "I-405-SepulvedaPassExpressLanes-DEIR-DEIS_Chapters3.18to7.pdf",
+     "pages": 540,
+     "mb": 25.2
+    },
+    {
+     "name": "I-405-SepulvedaPassExpressLanes-DEIR-DEIS_AppendixAtoK.pdf",
+     "pages": 484,
+     "mb": 100.3
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=578081",
+   "map_states": [
+    "CA"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "579953",
+   "title": "Ballard Link Extension",
+   "ceq": "20260153",
+   "type": "Draft",
+   "epa_comment_letter_date": null,
+   "federal_register_date": "2026-12-11",
+   "uid": "EISX-021-36-R10-1728553542",
+   "lead_agency": "Federal Transit Administration",
+   "cooperating_agencies": "FHWA, USACE, USCG",
+   "state_raw": "WA",
+   "comment_due": "2027-02-09",
+   "amended_notice_date": null,
+   "amended_notice": null,
+   "supplemental_info": null,
+   "noi_date": "2024-10-24",
+   "contact_name": "Tillinger, Todd",
+   "contact_phone": "206-220-7538",
+   "states": [
+    "WA"
+   ],
+   "documents": [
+    {
+     "name": "00_BLE DEIS Executive Summary.pdf",
+     "pages": 42,
+     "mb": 11.1
+    },
+    {
+     "name": "01_BLE DEIS Main Body.pdf",
+     "pages": 382,
+     "mb": 37.8
+    },
+    {
+     "name": "02_BLE DEIS Appendices A-G Supporting Information.pdf",
+     "pages": 102,
+     "mb": 2.6
+    },
+    {
+     "name": "03_BLE DEIS Appendix J Conceptual Design Drawing Set Part 1.pdf",
+     "pages": 154,
+     "mb": 112.6
+    },
+    {
+     "name": "04_BLE DEIS Appendix J Conceptual Design Drawing Set Part 2.pdf",
+     "pages": 64,
+     "mb": 71.6
+    },
+    {
+     "name": "05_BLE DEIS Appendix K SEPA Analysis.pdf",
+     "pages": 219,
+     "mb": 24.9
+    },
+    {
+     "name": "06_BLE DEIS Appendix L4.1 Supporting Information.pdf",
+     "pages": 200,
+     "mb": 56.0
+    },
+    {
+     "name": "07_BLE DEIS Appendix L4.2-L4.17 Supporting Information.pdf",
+     "pages": 328,
+     "mb": 77.9
+    },
+    {
+     "name": "08_BLE DEIS Appendix M Summary of Alternative Development.pdf",
+     "pages": 76,
+     "mb": 8.5
+    },
+    {
+     "name": "09_BLE DEIS Appendix N.1 Transportation Technical Report.pdf",
+     "pages": 721,
+     "mb": 115.1
+    },
+    {
+     "name": "10_BLE DEIS Appendix N.2 Visual Technical Report.pdf",
+     "pages": 138,
+     "mb": 13.8
+    },
+    {
+     "name": "11_BLE DEIS Appendix N.3 Noise and Vibration Technical Report.pdf",
+     "pages": 1216,
+     "mb": 91.7
+    },
+    {
+     "name": "12_BLE DEIS Appendix N.4 Ecosystems Technical Report.pdf",
+     "pages": 280,
+     "mb": 32.2
+    },
+    {
+     "name": "13_BLE DEIS Appendix N.5 Historic Archaeological Technical Report.pdf",
+     "pages": 1776,
+     "mb": 84.0
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579953",
+   "map_states": [
+    "WA"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  }
+ ]
+}
