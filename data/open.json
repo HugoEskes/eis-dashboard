@@ -1,155 +1,7 @@
 {
- "updated": "2026-12-14T03:33+00:00",
+ "updated": "2026-12-15T09:49+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
-  {
-   "eis_id": "577344",
-   "title": "Lower Missouri River Basin Flood Risk and Resiliency Comprehensive Study (System Plan) & Integrated Programmatic Environmental Impact Statement",
-   "ceq": "20260141",
-   "type": "Final",
-   "epa_comment_letter_date": null,
-   "federal_register_date": "2026-11-13",
-   "uid": "PEIS-202-00-G5P-1728988668",
-   "lead_agency": "U.S. Army Corps of Engineers",
-   "cooperating_agencies": "EPA, FEMA, USFWS, NRCS",
-   "state_raw": "Multi",
-   "comment_due": "2026-12-14",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2025-04-28",
-   "contact_name": "Dave Crane",
-   "contact_phone": "402-995-2676",
-   "states": [
-    "MO",
-    "IA",
-    "KS",
-    "NE"
-   ],
-   "documents": [
-    {
-     "name": "508_0. LoMo FRR Comprehensive Study Final Report_20261029.pdf",
-     "pages": 398,
-     "mb": 18.6
-    },
-    {
-     "name": "508_APPENDIX A.1_Past Performance Assessment_Final_20261016.pdf",
-     "pages": 93,
-     "mb": 4.5
-    },
-    {
-     "name": "508_APPENDIX A.2.1_RAS_Calibration_Final_20251107.pdf",
-     "pages": 128,
-     "mb": 13.5
-    },
-    {
-     "name": "508_APPENDIX A.2.2_RAS_Calibration_Final_20251107.pdf",
-     "pages": 52,
-     "mb": 4.7
-    },
-    {
-     "name": "508_APPENDIX A.3_Modeling Alternatives and Results_Final_20261016.pdf",
-     "pages": 161,
-     "mb": 14.4
-    },
-    {
-     "name": "508_Appendix A.3_X Modeling Alternative and Results Attachment_Final_20261016.pdf",
-     "pages": 277,
-     "mb": 37.3
-    },
-    {
-     "name": "508_APPENDIX A.4_Resiliency_Final_20261016.pdf",
-     "pages": 32,
-     "mb": 2.5
-    },
-    {
-     "name": "508_APPENDIX A.5_Stage Frequency_Final_508_POSTED_20260921.pdf",
-     "pages": 85,
-     "mb": 6.9
-    },
-    {
-     "name": "508_APPENDIX B Cost Appendix_Final_20261016.pdf",
-     "pages": 63,
-     "mb": 12.9
-    },
-    {
-     "name": "508_APPENDIX C_Environmental Appendix_Final_20261016.pdf",
-     "pages": 159,
-     "mb": 20.5
-    },
-    {
-     "name": "508_APPENDIX D_Real Estate Appendix_Final_20261027.pdf",
-     "pages": 26,
-     "mb": 0.9
-    },
-    {
-     "name": "508_APPENDIX E_Economic and Social Considerations_Final_20261016.pdf",
-     "pages": 164,
-     "mb": 11.3
-    },
-    {
-     "name": "508_APPENDIX F_Public Involvement Appendix_FInal_20261016.pdf",
-     "pages": 290,
-     "mb": 82.3
-    },
-    {
-     "name": "508_APPENDIX G_Maps_Final_20261016.pdf",
-     "pages": 43,
-     "mb": 35.4
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577344",
-   "map_states": [
-    "MO",
-    "IA",
-    "KS",
-    "NE"
-   ],
-   "scope": [],
-   "first_seen": "2026-12-11"
-  },
-  {
-   "eis_id": "577856",
-   "title": "Yahthumb Solar Project",
-   "ceq": "20260142",
-   "type": "Final",
-   "epa_comment_letter_date": null,
-   "federal_register_date": "2026-11-13",
-   "uid": "",
-   "lead_agency": "Bureau of Indian Affairs",
-   "cooperating_agencies": "BLM, EPA, USFWS",
-   "state_raw": "NV",
-   "comment_due": "2026-12-14",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2021-06-25",
-   "contact_name": "John F. Krause",
-   "contact_phone": "480-993-6497",
-   "states": [
-    "NV"
-   ],
-   "documents": [
-    {
-     "name": "Yahthumb Project Final EIS - Volume 1 (11-2-26)_508.pdf",
-     "pages": 146,
-     "mb": 10.6
-    },
-    {
-     "name": "Yahthumb Project Final EIS - Volume 2 (11-2-26)_508.pdf",
-     "pages": 377,
-     "mb": 24.9
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577856",
-   "map_states": [
-    "NV"
-   ],
-   "scope": [],
-   "first_seen": "2026-12-11"
-  },
   {
    "eis_id": "577589",
    "title": "Proposed Green Bay National Estuarine Research Reserve",
@@ -591,42 +443,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "eis_id": "577834",
-   "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
-   "ceq": "20260143",
-   "type": "Draft",
-   "epa_comment_letter_date": null,
-   "federal_register_date": "2026-11-13",
-   "uid": "2137-AF45",
-   "lead_agency": "Department of Transportation",
-   "cooperating_agencies": "EPA, FERC",
-   "state_raw": "NAT",
-   "comment_due": "2027-01-04",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2025-06-06",
-   "contact_name": "Carolyn Nelson",
-   "contact_phone": "202-366-4433",
-   "states": [
-    "NAT"
-   ],
-   "documents": [
-    {
-     "name": "LNG DEIS RIN 2137-AF45 10.27.26 final.pdf",
-     "pages": 108,
-     "mb": 1.2
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577834",
-   "map_states": [],
-   "scope": [
-    "National"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
    "eis_id": "579866",
    "title": "Rat Eradication from Four Uninhabited Aleutian Islands",
    "ceq": "20260152",
@@ -899,6 +715,47 @@
     "TN"
    ],
    "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "577834",
+   "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities",
+   "ceq": "20260143",
+   "type": "Draft",
+   "epa_comment_letter_date": "2026-12-14",
+   "federal_register_date": "2026-11-13",
+   "uid": "2137-AF45",
+   "lead_agency": "Department of Transportation",
+   "cooperating_agencies": "EPA, FERC",
+   "state_raw": "NAT",
+   "comment_due": "2027-01-19",
+   "amended_notice_date": "2026-12-18",
+   "amended_notice": "Revision to FR Notice Published 11/13/2026; Extending the Comment Period from 01/04/2027 to 01/19/2027.",
+   "supplemental_info": null,
+   "noi_date": "2025-06-06",
+   "contact_name": "Carolyn Nelson",
+   "contact_phone": "202-366-4433",
+   "states": [
+    "NAT"
+   ],
+   "documents": [
+    {
+     "name": "LNG DEIS RIN 2137-AF45 10.27.26 final.pdf",
+     "pages": 108,
+     "mb": 1.2
+    },
+    {
+     "name": "PHMSA DEIS Letter_signed.pdf",
+     "pages": 1,
+     "mb": 0.2
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577834",
+   "map_states": [],
+   "scope": [
+    "National"
+   ],
    "first_seen": "2026-12-11"
   },
   {
