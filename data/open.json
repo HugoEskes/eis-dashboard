@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:49+00:00",
+ "updated": "2026-12-16T05:44+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
   {
@@ -204,7 +204,7 @@
    "title": "I-49 Lafayette Connector",
    "ceq": "20260084",
    "type": "Draft Supplement",
-   "epa_comment_letter_date": "2026-09-10",
+   "epa_comment_letter_date": null,
    "federal_register_date": "2026-07-24",
    "uid": "",
    "lead_agency": "Federal Highway Administration",
