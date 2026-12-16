@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:44+00:00",
+ "updated": "2026-12-16T20:55+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
   {
@@ -686,7 +686,7 @@
    "title": "Project IKE Enrichment Facility in Roane County, Tennessee",
    "ceq": "20260149",
    "type": "Draft",
-   "epa_comment_letter_date": null,
+   "epa_comment_letter_date": "2026-12-14",
    "federal_register_date": "2026-11-27",
    "uid": "EISX-429-00-000-1770360643",
    "lead_agency": "Nuclear Regulatory Commission",
@@ -707,6 +707,11 @@
      "name": "Draft Environmental Impact Statement for Project IKE Enrichment Facility.pdf",
      "pages": 192,
      "mb": 4.7
+    },
+    {
+     "name": "20260149 Orano Nuclear DEIS Comment Letter.pdf",
+     "pages": 2,
+     "mb": 0.3
     }
    ],
    "rating": null,
