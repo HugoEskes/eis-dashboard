@@ -84,10 +84,8 @@ function renderStats() {
   const all = state.all;
   const soon = all.filter((e) => { const d = daysLeft(e.comment_due); return d !== null && d <= 14; }).length;
   const fresh = all.filter(isNew).length;
-  const scanned = all.filter((e) => state.scans[e.ceq]).length;
   $("stats").innerHTML = [
-    ["Open for comment", all.length], ["Close within 14 days", soon],
-    ["New this week", fresh], ["Scanned by field", `${scanned} / ${all.length}`],
+    ["Open for comment", all.length], ["Close within 14 days", soon], ["New this week", fresh],
   ].map(([t, v]) => `<div><dt>${t}</dt><dd>${v}</dd></div>`).join("");
 }
 
