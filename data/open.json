@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:02+00:00",
+ "updated": "2026-12-21T20:56+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
   {
@@ -601,87 +601,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "eis_id": "579208",
-   "title": "Logan River Final Watershed Plan and Environmental Impact Statement",
-   "ceq": "20260150",
-   "type": "Final",
-   "epa_comment_letter_date": "2026-12-09",
-   "federal_register_date": "2026-11-27",
-   "uid": "EISX-005-53-049-1248426274",
-   "lead_agency": "Natural Resource Conservation Service",
-   "cooperating_agencies": "EPA, USACE",
-   "state_raw": "UT",
-   "comment_due": "2027-01-11",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2024-03-11",
-   "contact_name": "Ammon Boswell",
-   "contact_phone": "435-459-1621",
-   "states": [
-    "UT"
-   ],
-   "documents": [
-    {
-     "name": "Logan River Final Plan-EIS.pdf",
-     "pages": 376,
-     "mb": 6.2
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix A.pdf",
-     "pages": 1063,
-     "mb": 32.0
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix B.pdf",
-     "pages": 8,
-     "mb": 3.6
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix C.pdf",
-     "pages": 16,
-     "mb": 2.9
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix D.pdf",
-     "pages": 27,
-     "mb": 0.5
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix E-1.pdf",
-     "pages": 400,
-     "mb": 49.6
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix E-2.pdf",
-     "pages": 281,
-     "mb": 34.8
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix E-3.pdf",
-     "pages": 571,
-     "mb": 65.1
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix E-4.pdf",
-     "pages": 473,
-     "mb": 41.3
-    },
-    {
-     "name": "Logan River Final Plan-EIS Appendix E-5.pdf",
-     "pages": 192,
-     "mb": 43.7
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579208",
-   "map_states": [
-    "UT"
-   ],
-   "scope": [],
-   "first_seen": "2026-12-11"
-  },
-  {
    "eis_id": "578788",
    "title": "Project IKE Enrichment Facility in Roane County, Tennessee",
    "ceq": "20260149",
@@ -911,6 +830,87 @@
    "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579953",
    "map_states": [
     "WA"
+   ],
+   "scope": [],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "eis_id": "579208",
+   "title": "Logan River Final Watershed Plan and Environmental Impact Statement",
+   "ceq": "20260150",
+   "type": "Final",
+   "epa_comment_letter_date": "2026-12-09",
+   "federal_register_date": "2026-11-27",
+   "uid": "EISX-005-53-049-1248426274",
+   "lead_agency": "Natural Resource Conservation Service",
+   "cooperating_agencies": "EPA, USACE",
+   "state_raw": "UT",
+   "comment_due": "2027-02-10",
+   "amended_notice_date": "2026-12-31",
+   "amended_notice": "Revision to FR Notice Published 11/27/2026; Extending the Comment Period from 01/11/2027 to 02/10/2027.",
+   "supplemental_info": null,
+   "noi_date": "2024-03-11",
+   "contact_name": "Ammon Boswell",
+   "contact_phone": "435-459-1621",
+   "states": [
+    "UT"
+   ],
+   "documents": [
+    {
+     "name": "Logan River Final Plan-EIS.pdf",
+     "pages": 376,
+     "mb": 6.2
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix A.pdf",
+     "pages": 1063,
+     "mb": 32.0
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix B.pdf",
+     "pages": 8,
+     "mb": 3.6
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix C.pdf",
+     "pages": 16,
+     "mb": 2.9
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix D.pdf",
+     "pages": 27,
+     "mb": 0.5
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-1.pdf",
+     "pages": 400,
+     "mb": 49.6
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-2.pdf",
+     "pages": 281,
+     "mb": 34.8
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-3.pdf",
+     "pages": 571,
+     "mb": 65.1
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-4.pdf",
+     "pages": 473,
+     "mb": 41.3
+    },
+    {
+     "name": "Logan River Final Plan-EIS Appendix E-5.pdf",
+     "pages": 192,
+     "mb": 43.7
+    }
+   ],
+   "rating": null,
+   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=579208",
+   "map_states": [
+    "UT"
    ],
    "scope": [],
    "first_seen": "2026-12-11"
