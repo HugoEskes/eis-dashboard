@@ -1,53 +1,7 @@
 {
- "updated": "2026-12-21T20:56+00:00",
+ "updated": "2026-12-22T18:58+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
-  {
-   "eis_id": "577589",
-   "title": "Proposed Green Bay National Estuarine Research Reserve",
-   "ceq": "20260140",
-   "type": "Draft",
-   "epa_comment_letter_date": null,
-   "federal_register_date": "2026-11-06",
-   "uid": "",
-   "lead_agency": "National Oceanic and Atmospheric Administration",
-   "cooperating_agencies": "",
-   "state_raw": "WI",
-   "comment_due": "2026-12-21",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2024-01-25",
-   "contact_name": "Erica Seiden",
-   "contact_phone": "240-429-5166",
-   "states": [
-    "WI"
-   ],
-   "documents": [
-    {
-     "name": "Proposed Green Bay National Estuarine Research Reserve Draft Environmental Impact Statement.pdf",
-     "pages": 260,
-     "mb": 9.3
-    },
-    {
-     "name": "Bay of Green Bay National Estuarine Research Reserve Draft Management Plan.pdf",
-     "pages": 155,
-     "mb": 5.6
-    },
-    {
-     "name": "Proposed Green Bay National Estuarine Research Reserve Designation DEIS and DMP Transmittal Memo.pdf",
-     "pages": 2,
-     "mb": 0.2
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=577589",
-   "map_states": [
-    "WI"
-   ],
-   "scope": [],
-   "first_seen": "2026-12-11"
-  },
   {
    "eis_id": "570327",
    "title": "Highway 252/I-94",
