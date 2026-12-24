@@ -1,43 +1,7 @@
 {
- "updated": "2026-12-23T18:50+00:00",
+ "updated": "2026-12-24T18:30+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
-  {
-   "eis_id": "575932",
-   "title": "Planning and Management of Domestic Sheep and Goat Grazing within the Range of Bighorn Sheep",
-   "ceq": "20260134",
-   "type": "Final",
-   "epa_comment_letter_date": null,
-   "federal_register_date": "2026-10-23",
-   "uid": "",
-   "lead_agency": "Forest Service",
-   "cooperating_agencies": "ARS",
-   "state_raw": "WA",
-   "comment_due": "2026-12-23",
-   "amended_notice_date": null,
-   "amended_notice": null,
-   "supplemental_info": null,
-   "noi_date": "2023-02-17",
-   "contact_name": "Andrew Hart",
-   "contact_phone": "509-664-9200",
-   "states": [
-    "WA"
-   ],
-   "documents": [
-    {
-     "name": "Planning and Management of Domestic Sheep and Goat Grazing within the Range of Bighorn Sheep Environmental Impact Statement.pdf",
-     "pages": 142,
-     "mb": 1.6
-    }
-   ],
-   "rating": null,
-   "epa_url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=575932",
-   "map_states": [
-    "WA"
-   ],
-   "scope": [],
-   "first_seen": "2026-12-11"
-  },
   {
    "eis_id": "578306",
    "title": "Lower Bear River Final Watershed Plan and Environmental Impact Statement",
