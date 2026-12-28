@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:54+00:00",
+ "updated": "2026-12-28T22:10+00:00",
  "source": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search?search=&commonSearch=openComment",
  "eis": [
   {
@@ -78,7 +78,7 @@
    "title": "Rat Eradication from Four Uninhabited Aleutian Islands",
    "ceq": "20260152",
    "type": "Draft",
-   "epa_comment_letter_date": null,
+   "epa_comment_letter_date": "2026-12-28",
    "federal_register_date": "2026-12-11",
    "uid": "2025-0026317-NEPA-001",
    "lead_agency": "Fish and Wildlife Service",
@@ -104,6 +104,11 @@
      "name": "Rat Eradication from Four Uninhabited Aleutian Islands Draft EIS_Vol 2_Appendices_Dec 2026.pdf",
      "pages": 380,
      "mb": 34.9
+    },
+    {
+     "name": "20260152.pdf",
+     "pages": 1,
+     "mb": 0.1
     }
    ],
    "rating": null,
